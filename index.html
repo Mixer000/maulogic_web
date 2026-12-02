@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Maulogic | Agentes de IA que venden por WhatsApp para pymes</title>
+<meta name="description" content="Maulogic crea agentes de IA que responden, califican y hacen seguimiento a tus clientes por WhatsApp las 24 horas. Pensado para pymes de Chile." />
+<meta name="theme-color" content="#0a0c12" />
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; manifest-src 'self'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests" />
+<meta name="referrer" content="strict-origin-when-cross-origin" />
+<link rel="canonical" href="https://maulogic.cl/" />
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png" />
+<link rel="manifest" href="site.webmanifest" />
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="es_CL" />
+<meta property="og:site_name" content="Maulogic" />
+<meta property="og:url" content="https://maulogic.cl/" />
+<meta property="og:title" content="Maulogic | Agentes de IA para WhatsApp" />
+<meta property="og:description" content="Tu pyme atendiendo y vendiendo por WhatsApp 24/7 con inteligencia artificial." />
+<meta property="og:image" content="https://maulogic.cl/img/og-maulogic.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="preload" href="fonts/sora-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="fonts/dm-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+<!-- Ícono de WhatsApp reutilizable -->
+<svg class="sprite" aria-hidden="true">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35zM12.05 21.5h-.01a9.4 9.4 0 0 1-4.79-1.31l-.34-.2-3.56.93.95-3.47-.22-.36a9.4 9.4 0 0 1-1.44-5.01c0-5.2 4.23-9.43 9.43-9.43 2.52 0 4.89.98 6.67 2.77a9.37 9.37 0 0 1 2.76 6.67c0 5.2-4.23 9.42-9.45 9.42zm8.03-17.45A11.27 11.27 0 0 0 12.05.72C5.79.72.7 5.8.7 12.06c0 2 .52 3.95 1.52 5.67L.6 23.6l6.01-1.58a11.33 11.33 0 0 0 5.43 1.38h.01c6.25 0 11.34-5.09 11.34-11.34 0-3.03-1.18-5.88-3.31-8.02z"/></symbol>
+</svg>
+
+<!-- ================= HEADER ================= -->
+<header class="header" id="header">
+  <nav class="container nav" aria-label="Principal">
+    <a href="#inicio" class="logo" aria-label="Maulogic, inicio">
+      <svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true">
+        <defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2ee6a8"/><stop offset=".5" stop-color="#3fb8ff"/><stop offset="1" stop-color="#8b6cff"/></linearGradient></defs>
+        <rect width="40" height="40" rx="11" fill="url(#lg)"/>
+        <path d="M10 28V13l10 10 10-10v15" fill="none" stroke="#0a0c12" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      maulogic
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#como-funciona">Cómo funciona</a></li>
+      <li><a href="#funciones">Funciones</a></li>
+      <li><a href="#rubros">Rubros</a></li>
+      <li><a href="#preguntas">Preguntas</a></li>
+    </ul>
+    <a class="btn btn-wa nav-cta js-wa" href="https://wa.me/56900000000?text=Hola%2C%20quiero%20saber%20m%C3%A1s%20sobre%20Maulogic%20para%20mi%20negocio"><svg><use href="#i-wa"/></svg>Escríbenos</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Abrir menú" aria-expanded="false" aria-controls="navLinks">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </nav>
+</header>
+
+<main id="contenido">
+<!-- ================= HERO ================= -->
+<section class="hero" id="inicio">
+  <div class="grid-bg"></div>
+  <div class="container hero-grid">
+    <div>
+      <div class="badge"><b>Nuevo</b> Agentes de IA para pymes</div>
+      <h1>Tu pyme vendiendo por <span class="grad-text">WhatsApp</span> las 24 horas</h1>
+      <p class="lead">Maulogic crea agentes de inteligencia artificial que responden, califican y hacen seguimiento a tus clientes en WhatsApp. Tú te enfocas en cerrar ventas; la IA se encarga del resto.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-wa js-wa" href="https://wa.me/56900000000?text=Hola%2C%20quiero%20saber%20m%C3%A1s%20sobre%20Maulogic%20para%20mi%20negocio"><svg><use href="#i-wa"/></svg>Habla con nosotros por WhatsApp</a>
+        <a class="btn btn-ghost" href="#como-funciona">Ver cómo funciona</a>
+      </div>
+      <p class="hero-note">Asesoría gratuita · Sin compromiso</p>
+      <div class="stats">
+        <div class="stat"><strong class="grad-text">24/7</strong><span>Atención sin pausas</span></div>
+        <div class="stat"><strong class="grad-text">Segundos</strong><span>Tiempo de respuesta</span></div>
+        <div class="stat"><strong class="grad-text">100%</strong><span>Conversaciones registradas</span></div>
+      </div>
+    </div>
+
+    <!-- Mockup de chat animado -->
+    <div class="phone" aria-label="Ejemplo de conversación con un agente de Maulogic">
+      <div class="phone-screen">
+        <div class="chat-top">
+          <div class="chat-avatar">M</div>
+          <div><strong>Ferretería El Roble</strong><small>Asistente virtual · en línea</small></div>
+        </div>
+        <div class="chat-body" id="chatBody">
+          <div class="msg in" data-who="in">Hola! ¿Tienen taladro percutor? Lo necesito para mañana<span class="time">22:41</span></div>
+          <div class="msg out" data-who="out">¡Hola! Sí, tenemos 3 modelos en stock 🔧 ¿Lo buscas para uso en casa o profesional?<span class="time">22:41</span></div>
+          <div class="msg in" data-who="in">Para la casa, algo económico<span class="time">22:42</span></div>
+          <div class="msg out" data-who="out">Te recomiendo el modelo 600W a $39.990. Puedes retirarlo mañana desde las 9:00 o lo despachamos 🚚<span class="time">22:42</span></div>
+          <div class="msg in" data-who="in">Retiro, ¿me lo pueden reservar?<span class="time">22:43</span></div>
+          <div class="msg out" data-who="out">¡Listo! Quedó reservado a tu nombre ✅ Te envío la ubicación del local.<span class="time">22:43</span></div>
+          <div class="typing" id="typing"><i></i><i></i><i></i></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= RUBROS (carrusel) ================= -->
+<div class="marquee-wrap" aria-label="Rubros que atendemos">
+  <p class="marquee-title">Agentes para todo tipo de pymes</p>
+  <div class="marquee" id="marquee">
+    <div class="chip"><span>🛒</span>Comercio y retail</div>
+    <div class="chip"><span>🍽️</span>Restaurantes</div>
+    <div class="chip"><span>🩺</span>Clínicas y consultas</div>
+    <div class="chip"><span>🔧</span>Talleres mecánicos</div>
+    <div class="chip"><span>🧱</span>Ferreterías</div>
+    <div class="chip"><span>📦</span>Tiendas online</div>
+    <div class="chip"><span>💇</span>Peluquerías y estética</div>
+    <div class="chip"><span>🏨</span>Turismo y hospedaje</div>
+    <div class="chip"><span>⚖️</span>Servicios profesionales</div>
+    <div class="chip"><span>🏋️</span>Gimnasios</div>
+  </div>
+</div>
+
+<!-- ================= CÓMO FUNCIONA ================= -->
+<section class="section" id="como-funciona">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Cómo funciona</span>
+      <h2>Un vendedor más en tu equipo, <span class="grad-text">listo en pocos pasos</span></h2>
+      <p>Nos encargamos de la parte técnica. Tú solo nos cuentas cómo funciona tu negocio.</p>
+    </div>
+    <div class="steps">
+      <article class="step reveal">
+        <div class="step-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg></div>
+        <h3>Conectamos tu WhatsApp</h3>
+        <p>Integramos el agente a tu número de WhatsApp Business y, si lo usas, a tu sistema de ventas, agenda o planilla.</p>
+      </article>
+      <article class="step reveal">
+        <div class="step-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/><path d="M9 21h6"/></svg></div>
+        <h3>Lo entrenamos con tu negocio</h3>
+        <p>Carga tus productos, precios, horarios y preguntas frecuentes. El agente habla con el tono de tu marca.</p>
+      </article>
+      <article class="step reveal">
+        <div class="step-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 6-6"/></svg></div>
+        <h3>Atiende, vende y mide</h3>
+        <p>Responde al instante, califica a cada cliente y te deriva los que están listos para comprar. Todo queda medido.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FUNCIONES ================= -->
+<section class="section pt-0" id="funciones">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Funciones</span>
+      <h2>Todo lo que tu agente puede hacer</h2>
+      <p>Tareas repetitivas que hoy le quitan horas a tu equipo, resueltas de forma automática.</p>
+    </div>
+    <div class="features reveal">
+      <div class="feature">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+        <h3>Respuesta inmediata 24/7</h3>
+        <p>Nadie se queda esperando, ni de noche ni el fin de semana.</p>
+      </div>
+      <div class="feature">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h11"/></svg>
+        <h3>Catálogo y precios</h3>
+        <p>Informa stock, precios y características de tus productos o servicios.</p>
+      </div>
+      <div class="feature">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+        <h3>Agenda de horas</h3>
+        <p>Reserva citas, visitas o retiros directamente en la conversación.</p>
+      </div>
+      <div class="feature">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.1V12a10 10 0 1 1-5.9-9.1"/><path d="M22 4L12 14l-3-3"/></svg>
+        <h3>Califica a tus clientes</h3>
+        <p>Detecta quién está listo para comprar y quién solo está cotizando.</p>
+      </div>
+      <div class="feature">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 9h8M8 13h5"/></svg>
+        <h3>Seguimiento automático</h3>
+        <p>Retoma conversaciones que quedaron a medias y recupera ventas perdidas.</p>
+      </div>
+      <div class="feature">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg>
+        <h3>Deriva a una persona</h3>
+        <p>Cuando el caso lo requiere, traspasa la conversación a tu equipo con todo el contexto.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SOLUCIONES POR RUBRO ================= -->
+<section class="section pt-0" id="rubros">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Soluciones</span>
+      <h2>Hecho a la medida de <span class="grad-text">tu rubro</span></h2>
+      <p>Cada negocio vende distinto. Configuramos el agente según cómo trabaja el tuyo.</p>
+    </div>
+
+    <div class="tabs" role="tablist">
+      <button class="tab" role="tab" aria-selected="true" aria-controls="p-comercio" id="t-comercio">Comercio</button>
+      <button class="tab" role="tab" aria-selected="false" aria-controls="p-salud" id="t-salud">Salud y bienestar</button>
+      <button class="tab" role="tab" aria-selected="false" aria-controls="p-servicios" id="t-servicios">Servicios</button>
+      <button class="tab" role="tab" aria-selected="false" aria-controls="p-online" id="t-online">Tiendas online</button>
+    </div>
+
+    <div class="panel active" id="p-comercio" role="tabpanel" aria-labelledby="t-comercio">
+      <div>
+        <h3>Comercio y retail</h3>
+        <p>Ferreterías, minimarkets, tiendas de ropa o repuestos: tus clientes preguntan por WhatsApp antes de ir al local.</p>
+        <ul class="checks">
+          <li>Consulta de stock y precios en tiempo real</li>
+          <li>Reserva de productos para retiro en tienda</li>
+          <li>Cotizaciones automáticas</li>
+          <li>Aviso de promociones a clientes frecuentes</li>
+        </ul>
+      </div>
+      <div class="example"><small>Ejemplo de conversación</small>
+        <div class="msg in">¿Tienen zapatillas talla 42?</div>
+        <div class="msg out">¡Sí! Tenemos 4 modelos en talla 42. ¿Te envío fotos y precios?</div>
+      </div>
+    </div>
+
+    <div class="panel" id="p-salud" role="tabpanel" aria-labelledby="t-salud">
+      <div>
+        <h3>Salud y bienestar</h3>
+        <p>Consultas médicas, dentales, kinesiología, centros de estética y gimnasios.</p>
+        <ul class="checks">
+          <li>Agenda y confirmación de horas</li>
+          <li>Recordatorios para reducir inasistencias</li>
+          <li>Información de valores, convenios y previsiones</li>
+          <li>Reagendamiento sin llamadas</li>
+        </ul>
+      </div>
+      <div class="example"><small>Ejemplo de conversación</small>
+        <div class="msg in">Quiero hora con el kinesiólogo esta semana</div>
+        <div class="msg out">Tengo disponible jueves 10:30 o viernes 16:00. ¿Cuál te acomoda?</div>
+      </div>
+    </div>
+
+    <div class="panel" id="p-servicios" role="tabpanel" aria-labelledby="t-servicios">
+      <div>
+        <h3>Servicios</h3>
+        <p>Talleres, estudios contables, abogados, gasfíteres, agencias y servicios técnicos.</p>
+        <ul class="checks">
+          <li>Recopila los datos del cliente antes de la visita</li>
+          <li>Cotiza servicios según requerimiento</li>
+          <li>Agenda visitas técnicas o reuniones</li>
+          <li>Informa el estado de un trabajo en curso</li>
+        </ul>
+      </div>
+      <div class="example"><small>Ejemplo de conversación</small>
+        <div class="msg in">Mi auto hace un ruido al frenar</div>
+        <div class="msg out">Puede ser desgaste de pastillas. ¿Me indicas marca, modelo y año para agendarte una revisión?</div>
+      </div>
+    </div>
+
+    <div class="panel" id="p-online" role="tabpanel" aria-labelledby="t-online">
+      <div>
+        <h3>Tiendas online</h3>
+        <p>Emprendimientos que venden por Instagram, web o marketplaces y cierran la venta por WhatsApp.</p>
+        <ul class="checks">
+          <li>Responde dudas de productos y tallas</li>
+          <li>Envía link de pago y confirma pedidos</li>
+          <li>Informa estado de despacho</li>
+          <li>Recupera carritos abandonados</li>
+        </ul>
+      </div>
+      <div class="example"><small>Ejemplo de conversación</small>
+        <div class="msg in">¿Cuánto demora el envío a Concepción?</div>
+        <div class="msg out">Llega en 2 a 3 días hábiles. Si compras hoy antes de las 14:00, sale mañana 📦</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= POR QUÉ MAULOGIC ================= -->
+<section class="section pt-0">
+  <div class="container why">
+    <div class="reveal">
+      <span class="eyebrow">Por qué Maulogic</span>
+      <h2>Inteligencia artificial <span class="grad-text">sin complicaciones</span></h2>
+      <p>Las grandes empresas ya automatizan su atención. Nosotros llevamos esa misma tecnología a las pymes, con acompañamiento cercano y precios acordes a tu tamaño.</p>
+      <a class="btn btn-wa js-wa" href="https://wa.me/56900000000?text=Hola%2C%20quiero%20saber%20m%C3%A1s%20sobre%20Maulogic%20para%20mi%20negocio"><svg><use href="#i-wa"/></svg>Quiero mi agente</a>
+    </div>
+    <div class="why-list">
+      <div class="why-item reveal"><strong>Sin conocimientos técnicos</strong><p>Nosotros configuramos todo. Tú solo nos das la información de tu negocio.</p></div>
+      <div class="why-item reveal"><strong>Acompañamiento cercano</strong><p>Te ayudamos en la puesta en marcha y ajustamos el agente según los resultados.</p></div>
+      <div class="why-item reveal"><strong>Pensado para pymes</strong><p>Planes flexibles según el volumen de conversaciones de tu negocio.</p></div>
+      <div class="why-item reveal"><strong>Datos para decidir</strong><p>Reportes de consultas, ventas y horarios de mayor demanda.</p></div>
+    </div>
+  </div>
+</section>
+
+<!--
+  ================= TESTIMONIOS (pendiente) =================
+  Cuando Maulogic tenga clientes reales, agregar aquí una sección
+  con sus comentarios y logos (con autorización de cada cliente).
+-->
+
+<!-- ================= PREGUNTAS FRECUENTES ================= -->
+<section class="section pt-0" id="preguntas">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Preguntas frecuentes</span>
+      <h2>Lo que necesitas saber</h2>
+    </div>
+    <div class="faq reveal">
+      <details>
+        <summary>¿Qué es Maulogic?</summary>
+        <p>Somos una empresa que crea agentes de inteligencia artificial para que las pymes atiendan y vendan por WhatsApp de forma automática, las 24 horas.</p>
+      </details>
+      <details>
+        <summary>¿Necesito saber de tecnología para usarlo?</summary>
+        <p>No. Nuestro equipo se encarga de la configuración. Solo necesitas un número de WhatsApp Business y la información de tu negocio.</p>
+      </details>
+      <details>
+        <summary>¿El agente reemplaza a mi equipo de ventas?</summary>
+        <p>No, lo complementa. El agente responde las consultas repetitivas y califica a los clientes, para que tu equipo dedique su tiempo a cerrar ventas.</p>
+      </details>
+      <details>
+        <summary>¿Qué pasa si el cliente pregunta algo que el agente no sabe?</summary>
+        <p>El agente deriva la conversación a una persona de tu equipo, con todo el historial, para que pueda continuar sin pedir los datos de nuevo.</p>
+      </details>
+      <details>
+        <summary>¿Cuánto tiempo toma implementarlo?</summary>
+        <p>Depende de la complejidad de tu negocio. Escríbenos y te damos un plazo estimado después de conocer tu caso.</p>
+      </details>
+      <details>
+        <summary>¿Cuánto cuesta?</summary>
+        <p>Tenemos planes según el volumen de conversaciones. Escríbenos por WhatsApp y te preparamos una propuesta sin compromiso.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CTA FINAL ================= -->
+<section class="container">
+  <div class="cta-band reveal">
+    <h2>¿Listo para vender mientras <span class="grad-text">duermes</span>?</h2>
+    <p>Escríbenos por WhatsApp y te mostramos cómo funcionaría un agente en tu negocio.</p>
+    <a class="btn btn-wa js-wa" href="https://wa.me/56900000000?text=Hola%2C%20quiero%20saber%20m%C3%A1s%20sobre%20Maulogic%20para%20mi%20negocio"><svg><use href="#i-wa"/></svg>Hablar por WhatsApp</a>
+  </div>
+</section>
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a href="#inicio" class="logo" aria-label="Maulogic">
+          <svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="url(#lg)"/><path d="M10 28V13l10 10 10-10v15" fill="none" stroke="#0a0c12" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          maulogic
+        </a>
+        <p>Agentes de IA que atienden y venden por WhatsApp para pymes de Chile.</p>
+        <a class="btn btn-ghost js-wa" href="https://wa.me/56900000000?text=Hola%2C%20quiero%20saber%20m%C3%A1s%20sobre%20Maulogic%20para%20mi%20negocio"><svg class="wa-color"><use href="#i-wa"/></svg>Escríbenos</a>
+      </div>
+      <div>
+        <h4>Soluciones</h4>
+        <ul>
+          <li><a href="#rubros">Comercio</a></li>
+          <li><a href="#rubros">Salud y bienestar</a></li>
+          <li><a href="#rubros">Servicios</a></li>
+          <li><a href="#rubros">Tiendas online</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Empresa</h4>
+        <ul>
+          <li><a href="#como-funciona">Cómo funciona</a></li>
+          <li><a href="#funciones">Funciones</a></li>
+          <li><a href="#preguntas">Preguntas frecuentes</a></li>
+          <li><a class="js-mail" href="mailto:contacto@maulogic.cl">Contacto</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="privacidad.html">Política de privacidad</a></li>
+          <li><a href="terminos.html">Términos y condiciones</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year">2026</span> Maulogic. Todos los derechos reservados.</span>
+      <span>Hecho en Chile 🇨🇱</span>
+    </div>
+  </div>
+</footer>
+
+<!-- Botón flotante -->
+<a class="wa-float js-wa" href="https://wa.me/56900000000?text=Hola%2C%20quiero%20saber%20m%C3%A1s%20sobre%20Maulogic%20para%20mi%20negocio" aria-label="Escríbenos por WhatsApp"><svg><use href="#i-wa"/></svg></a>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>
