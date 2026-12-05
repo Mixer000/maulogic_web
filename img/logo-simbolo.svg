@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1104 630">
+  <defs>
+    <linearGradient id="mg" gradientUnits="userSpaceOnUse" x1="60" y1="0" x2="1050" y2="0">
+      <stop offset="0" stop-color="#5a1fb5"/>
+      <stop offset=".14" stop-color="#4a3fc6"/>
+      <stop offset=".42" stop-color="#1aa6ee"/>
+      <stop offset=".6" stop-color="#00d6fb"/>
+      <stop offset="1" stop-color="#00f2ff"/>
+    </linearGradient>
+    <linearGradient id="red" gradientUnits="userSpaceOnUse" x1="830" y1="0" x2="960" y2="0">
+      <stop offset="0" stop-color="#ff5e63"/>
+      <stop offset=".25" stop-color="#ff5e63"/>
+      <stop offset="1" stop-color="#ff5e63" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="7" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <g id="ring"><circle r="31" fill="currentColor" opacity=".45" filter="url(#glow)"/><circle r="22" fill="#0b0f1a" stroke="currentColor" stroke-width="9"/><circle r="10" fill="#00eaff"/></g>
+  </defs>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- tramo que pasa por debajo -->
+    <path d="M140 82 L520 356" stroke="url(#mg)" stroke-width="46" stroke-linecap="butt"/>
+    <path d="M600 404 Q700 480 845 535" stroke="url(#mg)" stroke-width="46" stroke-linecap="butt"/>
+    <!-- contorno principal -->
+    <path d="M845 535 Q925 560 975 548 Q1030 532 1030 470 L1030 115 Q1030 48 968 88 L650 318 Q560 385 450 452 Q330 520 200 543 Q140 553 110 535 Q72 515 72 460 L72 120 Q72 52 140 82" stroke="url(#mg)" stroke-width="46"/>
+    <!-- brillo rojo -->
+    <path d="M832 531 Q900 556 960 550" stroke="url(#red)" stroke-width="46" stroke-linecap="butt"/>
+  </g>
+  <!-- red neuronal izquierda -->
+  <g fill="none" stroke="#1a8fb0" stroke-width="5">
+    <path d="M72 250 L162 288 L275 312 L312 213 M162 288 L222 438 L275 312 L390 372 L222 438 L135 548 M390 372 L352 500"/>
+  </g>
+  <g fill="#00eaff" filter="url(#glow)">
+    <circle cx="162" cy="288" r="12"/><circle cx="390" cy="372" r="12"/><circle cx="222" cy="438" r="12"/>
+  </g>
+  <circle cx="275" cy="312" r="15" fill="#ff5e63" filter="url(#glow)"/>
+  <use href="#ring" x="72" y="250" color="#8a55f0"/>
+  <use href="#ring" x="312" y="213" color="#4a9cf0"/>
+  <use href="#ring" x="135" y="548" color="#7a5cf0"/>
+  <use href="#ring" x="352" y="500" color="#4a9cf0"/>
+  <!-- circuito derecho -->
+  <g fill="none" stroke="#00c8e0" stroke-width="5">
+    <path d="M720 292 L720 358 L752 392"/>
+    <path d="M1008 275 L935 275 L897 313"/>
+  </g>
+  <g fill="#0b0f1a" stroke="#00eaff" stroke-width="7" filter="url(#glow)">
+    <circle cx="768" cy="408" r="15"/><circle cx="881" cy="329" r="15"/>
+  </g>
+  <circle cx="845" cy="537" r="22" fill="#ff5e63" filter="url(#glow)"/>
+  <circle cx="845" cy="537" r="8" fill="#ffe6e2"/>
+</svg>

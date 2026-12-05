@@ -23,7 +23,8 @@ terminos.html         Términos y condiciones
 css/styles.css        Estilos
 js/main.js            Interacciones (menú, pestañas, chat animado)
 fonts/                Tipografías alojadas en el propio sitio
-img/                  Logo, ícono y la imagen que se ve al compartir en redes
+img/                  Logo (SVG), ícono y la imagen que se ve al compartir en redes
+img/marca/            Logo en alta resolución (PNG 2048 px, fondo oscuro y transparente) y símbolo en SVG
 robots.txt, sitemap.xml, site.webmanifest
 .well-known/security.txt   Contacto para reportar fallas de seguridad
 .htaccess             Configuración de seguridad para hosting Apache (cPanel, Hostinger)
