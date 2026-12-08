@@ -6,7 +6,7 @@ Sitio estático (HTML, CSS y JavaScript, sin base de datos ni formularios). Así
 
 | Qué | Dónde | Cómo |
 |---|---|---|
-| Número de WhatsApp | Todos los archivos | Buscar y reemplazar `56900000000` por el número real (código de país, sin + ni espacios, ej: `56912345678`) |
+| Número de WhatsApp | Listo: +56 9 6148 6296 | Para cambiarlo, buscar y reemplazar `56961486296` en todos los archivos (código de país, sin + ni espacios) |
 | Correo de contacto | Todos los archivos | Buscar y reemplazar `contacto@maulogic.cl` si usarás otro |
 | Dominio | Todos los archivos | Buscar y reemplazar `maulogic.cl` si el dominio es otro |
 | Razón social, RUT, dirección, ciudad, proveedores | `privacidad.html` y `terminos.html` | Buscar `[COMPLETAR` y rellenar cada uno |

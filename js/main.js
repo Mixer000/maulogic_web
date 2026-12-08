@@ -4,7 +4,7 @@ document.documentElement.classList.add("js");
    CONFIGURACIÓN: cambia estos datos antes de publicar
    ========================================================= */
 const CONFIG = {
-  whatsapp: "56900000000",   // Número con código de país, sin + ni espacios. Reemplázalo también en los HTML (ver LEEME.md)
+  whatsapp: "56961486296",   // Número con código de país, sin + ni espacios. Reemplázalo también en los HTML (ver LEEME.md)
   mensaje:  "Hola, quiero saber más sobre Maulogic para mi negocio",
   email:    "contacto@maulogic.cl"
 };
