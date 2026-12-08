@@ -54,6 +54,17 @@ const io = new IntersectionObserver(entries => entries.forEach(e => {
 }), { threshold: .15 });
 document.querySelectorAll(".reveal").forEach(el => io.observe(el));
 
+
+// Pausa las animaciones cuando la zona no está en pantalla (ahorra CPU y batería)
+let heroVisible = true;
+if ("IntersectionObserver" in window) {
+  const vis = new IntersectionObserver(entries => entries.forEach(e => {
+    e.target.classList.toggle("is-off", !e.isIntersecting);
+    if (e.target.classList.contains("hero")) heroVisible = e.isIntersecting;
+  }), { rootMargin: "100px" });
+  document.querySelectorAll(".hero, .cta-band").forEach(el => vis.observe(el));
+}
+
 // Chat animado del teléfono (se repite en bucle)
 const msgs = [...document.querySelectorAll("#chatBody .msg")];
 const typing = document.getElementById("typing");
@@ -61,6 +72,7 @@ if (msgs.length && typing) {
 const wait = ms => new Promise(r => setTimeout(r, ms));
 async function playChat() {
   while (true) {
+    while (!heroVisible || document.hidden) await wait(500);
     msgs.forEach(m => m.classList.remove("show"));
     await wait(700);
     for (const m of msgs) {
