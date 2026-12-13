@@ -369,12 +369,13 @@ body{background-image:linear-gradient(rgba(11,21,48,.035) 1px,transparent 1px),l
 .cta-band{overflow:hidden}
 
 /* Íconos propios (duotono) */
-.ic{width:34px;height:34px;color:var(--text)}
+.ic{width:34px;height:34px;color:var(--text);display:block;flex:none}
 .ic .f{fill:rgba(0,134,166,.20)}
 .ic .c{fill:var(--coral)}
 .step-icon,.f-icon{width:58px;height:58px;border-radius:14px;display:grid;place-items:center;background:#eef7fa;border:1px solid rgba(0,134,166,.22);margin-bottom:22px;position:relative}
 .step-icon::after,.f-icon::after{content:"";position:absolute;top:-4px;right:-4px;width:8px;height:8px;border-radius:2px;background:var(--coral)}
 .feature .f-icon{margin-bottom:20px}
+.f-icon .ic,.step-icon .ic{display:block;margin:auto;position:static}
 .mi{width:20px;height:20px;color:var(--teal);flex:none}
 
 /* Tarjetas tipo HUD: esquinas que aparecen al pasar el mouse */
